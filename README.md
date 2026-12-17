@@ -33,6 +33,15 @@ I am an **M.Tech candidate in VLSI Design & Embedded Systems** at **Dayananda Sa
 
 ---
 
+### Honors, Fellowship & Certifications
+
+- **VLSID 2027 Conference Fellowship** *(Jan 2–6, 2027)* — Selected for the prestigious **VLSID 2027 Fellowship** to attend the International Conference on VLSI Design & Embedded Systems.
+- **VLSI Design Hands-on Session using C2S EDA Tool – CADENCE** *(Jan 27–31, 2026)* — 5-Day Skill Development Programme organized by Dept. of ECE, DSCE in association with **NxtGate Semiconductors, Bengaluru**.
+- **Physical Design Engineering Certification** *(Jan 2025 – Jul 2025)* — Takshila Institute of VLSI Technologies, Bengaluru (Synopsys ICC RTL-to-GDSII flow, STA, CTS, DRC/LVS, DFM).
+- **Analog VLSI Design & Layout Workshop** — Hands-on schematic design, simulation, and semi-custom/full-custom layout in **Cadence Virtuoso** (DSCE).
+
+---
+
 ### Core Technical Skills & EDA Toolchain
 
 | Domain | Tools & Technologies |
