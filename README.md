@@ -4,6 +4,7 @@
 
 **M.Tech VLSI Design & Embedded Systems | ASIC Physical Design (RTL-to-GDSII) • Analog & Custom Layout • RFSoC Hardware**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-momerf.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=070B14)](https://momerf.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed%20Omer%20Farooq-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-omer-farooq-208276237)
 [![Email](https://img.shields.io/badge/Email-contact.omers.bus%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.omers.bus@gmail.com)
 [![Location](https://img.shields.io/badge/Bengaluru-India-1F2937?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
